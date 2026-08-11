@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-heading: 'Manrope', 'Inter', sans-serif;
+
+  --color-agri-bg: #F7F8F5;
+  --color-agri-dark: #101C17;
+  --color-agri-green: #16A05D;
+  --color-agri-green-hover: #12824B;
+  --color-agri-blue: #356AE6;
+  --color-agri-orange: #F28C28;
+  --color-agri-soft-green: #DDEFE4;
+  --color-agri-soft-blue: #E7ECFA;
+  --color-agri-text: #17201C;
+  --color-agri-muted: #68716C;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #F7F8F5;
+  color: #17201C;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-heading);
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F7F8F5;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}

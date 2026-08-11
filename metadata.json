@@ -1,0 +1,6 @@
+{
+  "name": "AgriDirect - Next-Gen Agricultural Marketplace",
+  "description": "High-performance digital marketplace connecting buyers directly with verified farms, featuring real-time market data, traceability, and farm network sourcing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
